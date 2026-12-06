@@ -2,11 +2,17 @@
 
 Etsy'deki dijital ürünleri, resmi Etsy Open API ile araştırmak için oluşturulan panel.
 
-## Kurulum
+## Kurulum (komut yazmadan)
 
-1. [Node.js](https://nodejs.org) 20 veya üstü kurulu olmalı.
-2. Proje klasöründe `npm install`, ardından `npm run dev` çalıştır.
-3. `http://localhost:3000` adresini aç.
+1. GitHub sayfasında **Code → Download ZIP** ile projeyi indir ve zip'i aç.
+2. [Node.js](https://nodejs.org/en/download) kurulu değilse kur (LTS sürümü yeterli).
+3. Klasördeki başlatma dosyasına çift tıkla:
+   - **macOS:** `NichePilot-Baslat.command`. İlk açılışta macOS engellerse dosyaya sağ tıkla → **Aç** → **Aç**.
+   - **Windows:** `NichePilot-Baslat.bat`. "Windows korumalı" uyarısı çıkarsa **Ek bilgi → Yine de çalıştır**.
+4. İlk açılışta kurulum 1–2 dakika sürer, sonra tarayıcı kendiliğinden açılır.
+   Açılan pencereyi kapatınca uygulama durur.
+
+Terminal kullanmayı biliyorsan: `npm install`, ardından `npm run dev`, sonra `http://localhost:3000`.
 
 ## Etsy API anahtarı
 
